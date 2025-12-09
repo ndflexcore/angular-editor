@@ -15,7 +15,7 @@
   "peerDependencies": {
     "@angular/common": ">=14.0.0 <22",
     "@angular/core": ">=14.0.0 <22",
-    "@angular/forms": ">=14.0.0 <",
+    "@angular/forms": ">=14.0.0 <22",
     "@angular/material": ">=14.0.0 <22",
     "@angular/platform-browser": ">=14.0.0 <22",
     "ngx-color-picker": ">= 16.0.0",
