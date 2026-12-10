@@ -1,6 +1,6 @@
 {
   "name": "@ndflexcore/angular-editor",
-  "version": "1.0.90",
+  "version": "1.0.91",
   "description": "Fork of @kolkov/angular-editor modified for specific needs of our company. Please use the original repo at https://github.com/kolkov/angular-editor",
   "author": "Petr Humplík <humplikpetr@gmail.com>",
   "repository": {
@@ -21,7 +21,7 @@
     "@angular/forms": ">=14.0.0 <24",
     "@angular/material": ">=14.0.0 <24",
     "@angular/platform-browser": ">=14.0.0 <24",
-    "ngx-color-picker": ">= 16.0.0",
-    "rxjs": "^6.x.x"
+    "ngx-color-picker": "^19.0.0 || ^20.0.0",
+    "rxjs": "^6.5.3 || ^7.4.0"
   }
 }

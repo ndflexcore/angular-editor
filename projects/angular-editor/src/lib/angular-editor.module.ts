@@ -20,7 +20,7 @@ import {EditImageDialogComponent} from './edit-image-dialog.component';
 import {EditTableDialogComponent} from './edit-table-dialog.component';
 import {InsertColorDialogComponent} from './insert-color-dialog.component';
 import {InsertVideoDialogComponent} from './insert-video-dialog.component';
-import {ColorPickerModule} from 'ngx-color-picker';
+import {ColorPickerDirective} from 'ngx-color-picker';
 import {MatIconModule} from '@angular/material/icon';
 import {SetColumnWidthsDialogComponent} from './set-column-widths-dialog.component';
 
@@ -37,7 +37,7 @@ import {SetColumnWidthsDialogComponent} from './set-column-widths-dialog.compone
         MatCheckboxModule,
         MatProgressSpinnerModule,
         MatRadioModule,
-        ColorPickerModule,
+        ColorPickerDirective,
         MatSelectModule,
         MatIconModule
     ],
